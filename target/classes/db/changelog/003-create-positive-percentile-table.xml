@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<databaseChangeLog xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog
+        http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-4.9.xsd">
+
+    <changeSet id="003-create-positive-percentile-table" author="shep-optimizer">
+        <createTable tableName="positive_percentile">
+            <column name="id" type="BIGSERIAL">
+                <constraints primaryKey="true" nullable="false"/>
+            </column>
+            <column name="security" type="VARCHAR(20)">
+                <constraints nullable="false"/>
+            </column>
+            <column name="calc_date" type="DATE">
+                <constraints nullable="false"/>
+            </column>
+            <column name="percentile_rank" type="DOUBLE PRECISION">
+                <constraints nullable="false"/>
+            </column>
+            <column name="mw_10y" type="DOUBLE PRECISION"/>
+            <column name="mw_5y" type="DOUBLE PRECISION"/>
+            <column name="mw_3y" type="DOUBLE PRECISION"/>
+            <column name="mw_1y" type="DOUBLE PRECISION"/>
+            <column name="mw_252d" type="DOUBLE PRECISION"/>
+            <column name="mw_126d" type="DOUBLE PRECISION"/>
+            <column name="mw_60d" type="DOUBLE PRECISION"/>
+            <column name="mw_now_factor" type="DOUBLE PRECISION"/>
+            <column name="md_10y" type="DOUBLE PRECISION"/>
+            <column name="md_5y" type="DOUBLE PRECISION"/>
+            <column name="md_3y" type="DOUBLE PRECISION"/>
+            <column name="md_1y" type="DOUBLE PRECISION"/>
+            <column name="md_252d" type="DOUBLE PRECISION"/>
+            <column name="md_126d" type="DOUBLE PRECISION"/>
+            <column name="md_60d" type="DOUBLE PRECISION"/>
+            <column name="md_now_factor" type="DOUBLE PRECISION"/>
+            <column name="ms_10y" type="DOUBLE PRECISION"/>
+            <column name="ms_5y" type="DOUBLE PRECISION"/>
+            <column name="ms_3y" type="DOUBLE PRECISION"/>
+            <column name="ms_1y" type="DOUBLE PRECISION"/>
+            <column name="ms_252d" type="DOUBLE PRECISION"/>
+            <column name="ms_126d" type="DOUBLE PRECISION"/>
+            <column name="ms_60d" type="DOUBLE PRECISION"/>
+            <column name="ms_now_factor" type="DOUBLE PRECISION"/>
+        </createTable>
+
+        <addUniqueConstraint columnNames="security, calc_date, percentile_rank" constraintName="uk_positive_percentile_security_calc_date_percentile_rank" tableName="positive_percentile"/>
+    </changeSet>
+</databaseChangeLog>

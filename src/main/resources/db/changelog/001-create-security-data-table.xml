@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<databaseChangeLog xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog
+        http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-4.9.xsd">
+
+    <changeSet id="001-create-security-data-table" author="shep-optimizer">
+        <createTable tableName="security_data">
+            <column name="id" type="BIGSERIAL">
+                <constraints primaryKey="true" nullable="false"/>
+            </column>
+            <column name="security" type="VARCHAR(20)">
+                <constraints nullable="false"/>
+            </column>
+            <column name="trade_date" type="DATE">
+                <constraints nullable="false"/>
+            </column>
+            <column name="open" type="DOUBLE PRECISION"/>
+            <column name="high" type="DOUBLE PRECISION"/>
+            <column name="low" type="DOUBLE PRECISION"/>
+            <column name="close" type="DOUBLE PRECISION"/>
+            <column name="macd_h_weekly" type="DOUBLE PRECISION"/>
+            <column name="ema20_weekly" type="DOUBLE PRECISION"/>
+            <column name="macd_h_daily" type="DOUBLE PRECISION"/>
+            <column name="ema20_daily" type="DOUBLE PRECISION"/>
+            <column name="exp_macd_w" type="DOUBLE PRECISION"/>
+            <column name="exp_macd_d" type="DOUBLE PRECISION"/>
+            <column name="macd_totals" type="DOUBLE PRECISION"/>
+            <column name="exp_sum_macd" type="DOUBLE PRECISION"/>
+            <column name="ema_diff_weekly" type="DOUBLE PRECISION"/>
+            <column name="high_to_ema_d" type="DOUBLE PRECISION"/>
+            <column name="exp_ema20" type="DOUBLE PRECISION"/>
+            <column name="ema_diff_daily" type="DOUBLE PRECISION"/>
+            <column name="ema3_diff" type="DOUBLE PRECISION"/>
+            <column name="ema_totals" type="DOUBLE PRECISION"/>
+            <column name="exp_sum_ema" type="DOUBLE PRECISION"/>
+            <column name="mw_state" type="VARCHAR(20)"/>
+            <column name="daily_state" type="VARCHAR(20)"/>
+            <column name="ms_state" type="VARCHAR(20)"/>
+        </createTable>
+
+        <addUniqueConstraint columnNames="security, trade_date" constraintName="uk_security_data_security_trade_date" tableName="security_data"/>
+    </changeSet>
+</databaseChangeLog>
