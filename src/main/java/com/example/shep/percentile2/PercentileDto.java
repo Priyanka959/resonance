@@ -1,4 +1,4 @@
-package com.she.security.percentile2;
+package com.example.shep.percentile2;
 
 import jakarta.persistence.Column;
 import lombok.Getter;

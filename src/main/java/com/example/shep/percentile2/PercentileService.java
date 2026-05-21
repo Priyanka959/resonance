@@ -1,11 +1,11 @@
-package com.she.security.percentile2;
+package com.example.shep.percentile2;
 
 import java.time.LocalDate;
 import java.util.Comparator;
 import java.util.List;
 import java.util.stream.Collectors;
 
-import com.she.security.perc.SecurityDataEntity;
+import com.example.shep.security.perc.SecurityDataEntity;
 
 public class PercentileService {
 
