@@ -18,30 +18,30 @@
             <column name="percentile_rank" type="DOUBLE PRECISION">
                 <constraints nullable="false"/>
             </column>
-            <column name="mw_10y" type="DOUBLE PRECISION"/>
-            <column name="mw_5y" type="DOUBLE PRECISION"/>
-            <column name="mw_3y" type="DOUBLE PRECISION"/>
-            <column name="mw_1y" type="DOUBLE PRECISION"/>
-            <column name="mw_252d" type="DOUBLE PRECISION"/>
-            <column name="mw_126d" type="DOUBLE PRECISION"/>
-            <column name="mw_60d" type="DOUBLE PRECISION"/>
-            <column name="mw_now_factor" type="DOUBLE PRECISION"/>
-            <column name="md_10y" type="DOUBLE PRECISION"/>
-            <column name="md_5y" type="DOUBLE PRECISION"/>
-            <column name="md_3y" type="DOUBLE PRECISION"/>
-            <column name="md_1y" type="DOUBLE PRECISION"/>
-            <column name="md_252d" type="DOUBLE PRECISION"/>
-            <column name="md_126d" type="DOUBLE PRECISION"/>
-            <column name="md_60d" type="DOUBLE PRECISION"/>
-            <column name="md_now_factor" type="DOUBLE PRECISION"/>
-            <column name="ms_10y" type="DOUBLE PRECISION"/>
-            <column name="ms_5y" type="DOUBLE PRECISION"/>
-            <column name="ms_3y" type="DOUBLE PRECISION"/>
-            <column name="ms_1y" type="DOUBLE PRECISION"/>
-            <column name="ms_252d" type="DOUBLE PRECISION"/>
-            <column name="ms_126d" type="DOUBLE PRECISION"/>
-            <column name="ms_60d" type="DOUBLE PRECISION"/>
-            <column name="ms_now_factor" type="DOUBLE PRECISION"/>
+            <column name="macd_w_10y" type="DOUBLE PRECISION"/>
+            <column name="macd_w_5y" type="DOUBLE PRECISION"/>
+            <column name="macd_w_3y" type="DOUBLE PRECISION"/>
+            <column name="macd_w_1y" type="DOUBLE PRECISION"/>
+            <column name="macd_w_252d" type="DOUBLE PRECISION"/>
+            <column name="macd_w_126d" type="DOUBLE PRECISION"/>
+            <column name="macd_w_60d" type="DOUBLE PRECISION"/>
+            <column name="macd_w_now_factor" type="DOUBLE PRECISION"/>
+            <column name="macd_d_10y" type="DOUBLE PRECISION"/>
+            <column name="macd_d_5y" type="DOUBLE PRECISION"/>
+            <column name="macd_d_3y" type="DOUBLE PRECISION"/>
+            <column name="macd_d_1y" type="DOUBLE PRECISION"/>
+            <column name="macd_d_252d" type="DOUBLE PRECISION"/>
+            <column name="macd_d_126d" type="DOUBLE PRECISION"/>
+            <column name="macd_d_60d" type="DOUBLE PRECISION"/>
+            <column name="macd_d_now_factor" type="DOUBLE PRECISION"/>
+            <column name="macd_s_10y" type="DOUBLE PRECISION"/>
+            <column name="macd_s_5y" type="DOUBLE PRECISION"/>
+            <column name="macd_s_3y" type="DOUBLE PRECISION"/>
+            <column name="macd_s_1y" type="DOUBLE PRECISION"/>
+            <column name="macd_s_252d" type="DOUBLE PRECISION"/>
+            <column name="macd_s_126d" type="DOUBLE PRECISION"/>
+            <column name="macd_s_60d" type="DOUBLE PRECISION"/>
+            <column name="macd_s_now_factor" type="DOUBLE PRECISION"/>
         </createTable>
 
         <addUniqueConstraint columnNames="security, calc_date, percentile_rank" constraintName="uk_negative_percentile_security_calc_date_percentile_rank" tableName="negative_percentile"/>
